@@ -12,6 +12,9 @@ This site is his portfolio. Every page has a Markdown version (add .md, or reque
 
 ## Insights
 
+- [The pipeline stopped filling itself: what enterprise companies must change in 2027](https://rahadarefin.com/insights/enterprise-pipeline-shift.md): Firms that once turned work away are now chasing deals. Why enterprise pipelines dried up across industries, and the 2027 moves that turn it around.
+- [Your next client will ask AI about you first: how enterprise buying works in 2027](https://rahadarefin.com/insights/ai-changed-enterprise-buying.md): In 2027, AI shapes most B2B purchases before a seller is called. How enterprise buyers really decide, what they fear, and how to become their favorite.
+- [Who owns revenue in your company? The 2027 case for a growth leader](https://rahadarefin.com/insights/who-owns-revenue-growth-leader.md): When the founder’s network stops filling the pipeline, someone has to own revenue. What a growth leader does, when you need one, and how to judge one.
 - [The first 90 days as Head of Digital: a practical playbook](https://rahadarefin.com/insights/first-90-days-head-of-digital.md): How to spend your first 90 days as Head of Digital: listen and audit, deliver quick wins, then build the operating system. What to avoid in month one.
 - [Stop judging paid media by CPL: the cost-per-SAL framework](https://rahadarefin.com/insights/cost-per-sal-framework.md): Cost per lead hides what growth really costs. Learn the cost-per-SAL framework: pipeline metrics, 4- and 13-week lead cohorts, and the CRM counting trap.
 - [How I audit a Google Ads account in 90 minutes](https://rahadarefin.com/insights/google-ads-audit-90-minutes.md): A practical 90-minute Google Ads audit: conversion tracking, structure, search terms, ads, landing pages, bidding, and a one-page summary owners act on.

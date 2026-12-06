@@ -31,12 +31,22 @@ var SITE_HOST = 'rahadarefin.com';
     analytics_storage: state, wait_for_update: 500
   });
 
-  (function (w, d, s, l, i) {
-    w[l] = w[l] || []; w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
-    var f = d.getElementsByTagName(s)[0], j = d.createElement(s);
-    j.async = true; j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i;
-    f.parentNode.insertBefore(j, f);
-  })(w, d, 'script', 'dataLayer', GTM_ID);
+  /* Performance: Tag Manager loads after the page has finished loading, as soon as the
+     visitor interacts (scroll, tap, key, mouse) or 4 seconds after load, whichever is first.
+     This keeps third-party code from slowing the first view. Actions taken before it loads
+     are kept in the dataLayer and sent once it starts. */
+  var started = false, EVENTS = ['scroll', 'pointerdown', 'keydown', 'touchstart', 'mousemove'];
+  function startGTM() {
+    if (started) return; started = true;
+    EVENTS.forEach(function (e) { w.removeEventListener(e, startGTM, { passive: true }); });
+    w.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+    var j = d.createElement('script'); j.async = true;
+    j.src = 'https://www.googletagmanager.com/gtm.js?id=' + GTM_ID;
+    (d.head || d.documentElement).appendChild(j);
+  }
+  EVENTS.forEach(function (e) { w.addEventListener(e, startGTM, { passive: true }); });
+  function afterLoad() { setTimeout(startGTM, 4000); }
+  if (d.readyState === 'complete') afterLoad(); else w.addEventListener('load', afterLoad);
 
   function decide(v) {
     try { localStorage.setItem(KEY, v); } catch (e) {}

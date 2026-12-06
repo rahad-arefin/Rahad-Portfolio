@@ -116,11 +116,14 @@ Full context, challenges and approach for each: [rahadarefin.com/#work](https://
 
 Practical playbooks from real accounts, published on his website:
 
-1. **[The first 90 days as Head of Digital: a practical playbook](https://rahadarefin.com/insights/first-90-days-head-of-digital.html)**: listen and audit, deliver quick wins, then build the operating system, and what to avoid in month one.
-2. **[Stop judging paid media by CPL: the cost-per-SAL framework](https://rahadarefin.com/insights/cost-per-sal-framework.html)**: pipeline metrics, 4- and 13-week lead cohorts, and the CRM counting trap.
-3. **[How I audit a Google Ads account in 90 minutes](https://rahadarefin.com/insights/google-ads-audit-90-minutes.html)**: conversion tracking, structure, search terms, ads, landing pages, bidding and a one-page summary.
-4. **[The 80/20 budget rule: how to scale paid media without gambling](https://rahadarefin.com/insights/80-20-paid-media-budget-rule.html)**: about 80% behind proven campaigns, about 20% for structured tests.
-5. **[How I built a zero-cost AI reporting pipeline for Google Ads and Meta Ads](https://rahadarefin.com/insights/zero-cost-ai-reporting-pipeline.html)**: Google Ads Scripts, one Google Sheet, Meta's connector and Claude, with no paid connector.
+1. **[The pipeline stopped filling itself: what enterprise companies must change in 2027](https://rahadarefin.com/insights/enterprise-pipeline-shift.html)**: why firms that once turned work away are now chasing deals, the same pattern across six industries, a pipeline gap calculator and seven moves for 2027.
+2. **[Your next client will ask AI about you first: how enterprise buying works in 2027](https://rahadarefin.com/insights/ai-changed-enterprise-buying.html)**: how buyers research with AI and pick a favorite before they call, what they privately fear, a 10-minute AI visibility test and the proof each industry needs.
+3. **[Who owns revenue in your company? The 2027 case for a growth leader](https://rahadarefin.com/insights/who-owns-revenue-growth-leader.html)**: the rainmaker problem, where revenue leaks, an eight-question ownership check, hire versus fractional versus agency, and how to judge a growth leader.
+4. **[The first 90 days as Head of Digital: a practical playbook](https://rahadarefin.com/insights/first-90-days-head-of-digital.html)**: listen and audit, deliver quick wins, then build the operating system, and what to avoid in month one.
+5. **[Stop judging paid media by CPL: the cost-per-SAL framework](https://rahadarefin.com/insights/cost-per-sal-framework.html)**: pipeline metrics, 4- and 13-week lead cohorts, and the CRM counting trap.
+6. **[How I audit a Google Ads account in 90 minutes](https://rahadarefin.com/insights/google-ads-audit-90-minutes.html)**: conversion tracking, structure, search terms, ads, landing pages, bidding and a one-page summary.
+7. **[The 80/20 budget rule: how to scale paid media without gambling](https://rahadarefin.com/insights/80-20-paid-media-budget-rule.html)**: about 80% behind proven campaigns, about 20% for structured tests.
+8. **[How I built a zero-cost AI reporting pipeline for Google Ads and Meta Ads](https://rahadarefin.com/insights/zero-cost-ai-reporting-pipeline.html)**: Google Ads Scripts, one Google Sheet, Meta's connector and Claude, with no paid connector.
 
 ## Free tools
 
@@ -164,7 +167,7 @@ The website is built with plain HTML, CSS and JavaScript, with no framework and 
 
 ```
 index.html                 Homepage: portfolio, case studies, tools, FAQ
-insights/                  Five articles, each with its own share image
+insights/                  Eight articles, each with its own share image
 404.html                   Custom not-found page
 rahad*.webp                Headshot in several sizes (the browser picks the smallest that looks sharp)
 analytics.js               Google Tag Manager with Consent Mode v2 (GA4 and Clarity run inside Tag Manager)
