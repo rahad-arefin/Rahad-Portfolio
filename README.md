@@ -59,7 +59,7 @@ This repository contains the source code of his personal portfolio website, **[r
 ## Experience
 
 ### Sylvex Innovation · Digital Marketing Manager
-*Sydney, NSW, Australia (remote) · 2021 to present*
+*Sydney, NSW, Australia · 2021 to present*
 
 - Leads a 24-member team across PPC, SEO, paid social, creative and content.
 - Owns a $440K+ annual paid media budget at 4.7x ROAS.
